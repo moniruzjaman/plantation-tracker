@@ -112,7 +112,7 @@ tbody tr{border-bottom:1px solid #e5e7eb}
 </style>
 <!-- Open Graph tags for Messenger, WhatsApp and Facebook -->
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://plantation.krishiai.live/">
+<meta property="og:url" content="https://plantation-tracker.vercel.app/">
 <meta property="og:title" content="বৃক্ষ রোপণে সাজাই দেশ, সবার আগে বাংলাদেশ">
 <meta property="og:description" content="৫ বছরে ২৫ কোটি বৃক্ষরোপণ কর্মসূচি।">
 
@@ -121,7 +121,7 @@ tbody tr{border-bottom:1px solid #e5e7eb}
      Social platforms cache link-preview images independently of Vercel
      and of each other, often for days-to-weeks -- a new query string is
      the only reliable way to force a fresh fetch everywhere at once. -->
-<meta property="og:image" content="https://plantation.krishiai.live/og-share-large.png?v=3">
+<meta property="og:image" content="https://plantation-tracker.vercel.app/og-share-large.png?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/png">
@@ -1353,7 +1353,7 @@ var CATEGORY_OPTS = ["ফলদ","বনজ","ঔষধি","অন্যান�
 // Access-Control-Allow-Origin: * on /api/* (vercel.json), so an absolute
 // cross-origin URL from the native WebView works fine.
 var GAS_SYNC_ENDPOINT = (window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform())
-  ? "https://plantation.krishiai.live/api/gas-sync"
+  ? "https://plantation-tracker.vercel.app/api/gas-sync"
   : "/api/gas-sync";
 var AGE_OPTS=["","১ মাস - ৬ মাস","৬ মাস - ১ বছর","১ বছর - ২ বছর","২ বছরের বেশি"];
 var CATEGORIES=[
@@ -2098,7 +2098,7 @@ window.showBanner=showBanner;window.hideBanner=hideBanner;
 // ── Share modal ──
 var SHARE_TITLE="বৃক্ষরোপণ ট্র্যাকার | ০৫ বছরে ২৫ কোটি বৃক্ষরোপণ কর্মসূচি";
 var SHARE_TEXT="বৃক্ষ রোপণের তথ্য দিন, সবুজ বিপ্লবে অংশ নিন।";
-var SHARE_URLS=["https://plantation.krishiai.live","https://plantation-tracker.vercel.app"];
+var SHARE_URLS=["https://plantation-tracker.vercel.app"];
 // Always share the canonical root domain (SHARE_URLS[0]) -- never
 // window.location.href. This code runs inside an <iframe src="/plantation.html">
 // (see App.tsx), so window.location.href here is always the iframe's own bare
