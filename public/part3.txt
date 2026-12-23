@@ -661,7 +661,7 @@ window.showBanner=showBanner;window.hideBanner=hideBanner;
 // ── Share modal ──
 var SHARE_TITLE="বৃক্ষরোপণ ট্র্যাকার | ০৫ বছরে ২৫ কোটি বৃক্ষরোপণ কর্মসূচি";
 var SHARE_TEXT="বৃক্ষ রোপণের তথ্য দিন, সবুজ বিপ্লবে অংশ নিন।";
-var SHARE_URLS=["https://plantation.krishiai.live","https://plantation-tracker.vercel.app"];
+var SHARE_URLS=["https://plantation-tracker.vercel.app"];
 // Always share the canonical root domain (SHARE_URLS[0]) -- never
 // window.location.href. This code runs inside an <iframe src="/plantation.html">
 // (see App.tsx), so window.location.href here is always the iframe's own bare
